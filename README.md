@@ -3,6 +3,17 @@
 Remote, task-based Data Analysis internship at **Cognifyz IT Solutions Pvt. Ltd.** (Sep - Oct 2026).
 I completed **Level 1** and **Level 2** tasks on a restaurant dataset using Python.
 
+## Business decision brief
+
+| Stakeholder question | Evidence / implication |
+|---|---|
+| Which cuisines and locations warrant review? | Cuisine and city distributions identify common offerings and geographic concentration. |
+| Does online delivery imply better ratings? | The raw mean comparison (3.25 vs 2.47) changes to 3.38 vs 3.47 after excluding 2,148 unrated records. Zero ratings are missing feedback, not genuine scores. |
+| Which segments should be compared? | Price range, review volume, cuisine mix and location can be explored before making recommendations. |
+
+**Limitations:** Sample coverage, unrated records, missing coordinates and vote-count skew affect comparisons. The analysis is observational and does not establish causation. This is a task-based work sample, not a claim of operational business impact.
+
+
 ## Dataset
 - 9,551 restaurants, 21 columns
 - Columns include cuisines, city, price range, aggregate rating, votes, online delivery, table booking, latitude and longitude
@@ -53,4 +64,8 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
 ## Author
 **Gaurav Govind Nikam**
-[LinkedIn](https://linkedin.com/in/gaurav-nikam-ds) | [Portfolio](https://gauravnikam.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/gaurav-nikam-ds) | [Portfolio](https://gauravnikam.vercel.app)
+
+---
+
+[Author profile](https://github.com/gaurav-nikam-ds)
